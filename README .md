@@ -2,6 +2,7 @@
 
 An exploratory analysis, a next-day AQI prediction model, and an interactive dashboard built on daily air quality data from Indian cities.
 
+**Live dashboard:** https://air-quality-analysis-p46axbku7k48hbjb9puotm.streamlit.app/
 
 ## Questions
 1. Which Indian cities have the worst air quality?
