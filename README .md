@@ -4,6 +4,8 @@ An exploratory analysis, a next-day AQI prediction model, and an interactive das
 
 **Live dashboard:** https://air-quality-analysis-p46axbku7k48hbjb9puotm.streamlit.app/
 
+![Dashboard screenshot](screenshots/dashboard.png)
+
 ## Questions
 1. Which Indian cities have the worst air quality?
 2. How does air quality change through the year?
